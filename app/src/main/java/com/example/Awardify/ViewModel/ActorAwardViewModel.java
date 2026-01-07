@@ -2,7 +2,6 @@ package com.example.Awardify.ViewModel;
 
 import android.app.Application;
 import android.util.Log;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.lifecycle.AndroidViewModel;
@@ -10,15 +9,14 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
 import com.example.Awardify.API.ApiFactory;
-import com.example.Awardify.AwardDoc;
-import com.example.Awardify.AwardResponse;
-import com.example.Awardify.Nomination;
+import com.example.Awardify.Model.AwardDoc;
+import com.example.Awardify.Model.AwardResponse;
+import com.example.Awardify.Model.Nomination;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import io.reactivex.rxjava3.android.schedulers.AndroidSchedulers;
-import io.reactivex.rxjava3.core.Scheduler;
 import io.reactivex.rxjava3.disposables.CompositeDisposable;
 import io.reactivex.rxjava3.disposables.Disposable;
 import io.reactivex.rxjava3.functions.Action;

@@ -1,7 +1,7 @@
 package com.example.Awardify.API;
 
-import com.example.Awardify.ActorResponse;
-import com.example.Awardify.AwardResponse;
+import com.example.Awardify.Model.ActorResponse;
+import com.example.Awardify.Model.AwardResponse;
 
 import io.reactivex.rxjava3.core.Single;
 import retrofit2.http.GET;

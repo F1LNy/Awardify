@@ -10,10 +10,10 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
+import com.example.Awardify.Model.ActorInfo;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 
 public class ActorSelectAdapter extends RecyclerView.Adapter<ActorSelectAdapter.ViewHolderActor> {
     private List<ActorInfo> actor = new ArrayList<>();

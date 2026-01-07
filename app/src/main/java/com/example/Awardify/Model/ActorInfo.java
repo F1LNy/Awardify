@@ -1,4 +1,4 @@
-package com.example.Awardify;
+package com.example.Awardify.Model;
 
 import com.google.gson.annotations.SerializedName;
 
