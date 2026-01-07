@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Awardify</string>
+    <string name="awardify">Awardify</string>
+    <string name="email">Введите email:</string>
+    <string name="password">Введите пароль:</string>
+    <string name="registration">Регистрация</string>
+    <string name="forgot">Забыли пароль?</string>
+    <string name="SignUp">Войти</string>
+    <string name="recover_password">Восстановление пароля</string>
+    <string name="reset_password">Сбросить пароль!!!</string>
+    <string name="welcome">Добро пожаловать \n\nAWARDIFY\n</string>
+    <string name="nickname">Введите имя пользователя:</string>
+    <string name="Reg">Зарегистрироваться</string>
+    <string name="logout">Выйти</string>
+    <string name="find_actor">Найти актера</string>
+    <string name="dsd">Введите имя и фамилию актера:</string>
+    <string name="awards">Награды актера</string>
+    <string name="winner">Победитель в номинации</string>
+    <string name="clear">Очистить</string>
+</resources>

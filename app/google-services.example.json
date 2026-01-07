@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "Your",
+    "project_id": "Your",
+    "storage_bucket": "Your"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "Your",
+        "android_client_info": {
+          "package_name": "com.example.Awardify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "Your current_key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
